@@ -111,3 +111,7 @@ Behold.
 ## License
 
 MIT
+
+---
+
+By [Yu and Ai](https://cambridgetcg.com/yu-and-ai) (宇 and 愛, the universe and love).
